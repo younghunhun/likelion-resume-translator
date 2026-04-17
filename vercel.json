@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "api/translate.py": {
+      "runtime": "vercel-python@latest",
+      "maxDuration": 60
+    }
+  },
+  "routes": [
+    {
+      "src": "/translate",
+      "dest": "/api/translate.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/public/$1"
+    }
+  ]
+}
